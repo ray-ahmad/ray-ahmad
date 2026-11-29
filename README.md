@@ -30,50 +30,50 @@ Sunday                   277 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       4 hrs 16 mins       █████████████░░░░░░░░░░░░   50.72 % 
-Other                    2 hrs 43 mins       ████████░░░░░░░░░░░░░░░░░   32.25 % 
-SQL                      40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
-Markdown                 36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
-YAML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+Go                       4 hrs 16 mins       █████████████░░░░░░░░░░░░   52.50 % 
+Other                    2 hrs 29 mins       ████████░░░░░░░░░░░░░░░░░   30.65 % 
+SQL                      36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.49 % 
+Markdown                 36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+YAML                     5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 19 mins       ███████████████████░░░░░░   76.33 % 
-Antigravity CLI          1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.99 % 
-DataGrip                 43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.68 % 
+VS Code                  6 hrs 19 mins       ███████████████████░░░░░░   77.73 % 
+Antigravity CLI          1 hr 14 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.26 % 
+DataGrip                 34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.00 % 
 
 🐱‍💻 Projects: 
-shipping-be              4 hrs 48 mins       ██████████████░░░░░░░░░░░   57.93 % 
-shipping                 2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   32.46 % 
-temas                    40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
-atlantic                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
-shipping-customer-fe     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
+shipping-be              4 hrs 48 mins       ███████████████░░░░░░░░░░   58.99 % 
+shipping                 2 hrs 41 mins       ████████░░░░░░░░░░░░░░░░░   33.06 % 
+temas                    31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
+atlantic                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+shipping-customer-fe     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 
 💻 Operating System: 
-Linux                    8 hrs 17 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs 8 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 42 mins (81.0%)
+⏱ AI Coding Time: 6 hrs 42 mins (82.49%)
 
 ✍️ 0 lines written by AI, 139 lines written by hand (0.0% AI-written)
 
 🔤 475,713 Input Tokens, 60,567 Output Tokens
 
-💵 $3.07 Estimated AI Cost This Week
+💵 $2.34 Estimated AI Cost This Week
 
-🧠 10 AI Sessions, 104 AI Prompts
+🧠 9 AI Sessions, 112 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 109 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📝 Concise Prompter — average 102 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 17:27:04 UTC
+ Last Updated on 29/11/2026 17:32:43 UTC
 <!--END_SECTION:waka-->
