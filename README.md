@@ -1,9 +1,9 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C871%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C873%20hrs%201%20min-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-314%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-315%20hrs%206%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -30,51 +30,51 @@ Sunday                   277 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       8 hrs 50 mins       ██████████░░░░░░░░░░░░░░░   38.09 % 
-Other                    8 hrs 22 mins       █████████░░░░░░░░░░░░░░░░   36.13 % 
-Vue                      2 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.66 % 
-TypeScript               1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
-Markdown                 57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.16 % 
+Go                       8 hrs 7 mins        ██████████░░░░░░░░░░░░░░░   39.45 % 
+Other                    7 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   35.45 % 
+Vue                      2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
+TypeScript               56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
+Markdown                 46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
 
 🔥 Editors: 
-VS Code                  17 hrs 24 mins      ███████████████████░░░░░░   75.06 % 
-Antigravity CLI          4 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.99 % 
-DataGrip                 59 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
-Antigravity              23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
+VS Code                  15 hrs 29 mins      ███████████████████░░░░░░   75.29 % 
+Antigravity CLI          3 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
+DataGrip                 1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+Antigravity              23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
 
 🐱‍💻 Projects: 
-shipping-be              9 hrs 18 mins       ██████████░░░░░░░░░░░░░░░   40.13 % 
-shipping                 6 hrs 33 mins       ███████░░░░░░░░░░░░░░░░░░   28.29 % 
-shipping-customer-fe     2 hrs 35 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-rayhan.ahmad@temasline.co1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
-shipping-admin-fe        1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.30 % 
+shipping-be              8 hrs 15 mins       ██████████░░░░░░░░░░░░░░░   40.08 % 
+shipping                 4 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
+rayhan.ahmad@temasline.co2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
+shipping-admin-fe        2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
+shipping-customer-fe     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
 
 💻 Operating System: 
-Linux                    23 hrs 12 mins      █████████████████████████   100.00 % 
+Linux                    20 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 16 hrs 16 mins (70.16%)
+⏱ AI Coding Time: 13 hrs 27 mins (65.39%)
 
-✍️ 0 lines written by AI, 565 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 508 lines written by hand (0.0% AI-written)
 
-🔤 773,032 Input Tokens, 58,428 Output Tokens
+🔤 592,751 Input Tokens, 45,213 Output Tokens
 
-💵 $1.60 Estimated AI Cost This Week
+💵 $1.23 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 283 AI Prompts
+🧠 23 AI Sessions, 246 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 234 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📝 Concise Prompter — average 240 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 08/12/2026 21:15:28 UTC
+ Last Updated on 09/12/2026 23:58:29 UTC
 <!--END_SECTION:waka-->
