@@ -1,7 +1,7 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C873%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C875%20hrs%2058%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-315%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-315%20hrs%2054%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -30,51 +30,51 @@ Sunday                   277 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       8 hrs 7 mins        ██████████░░░░░░░░░░░░░░░   39.45 % 
-Other                    7 hrs 17 mins       █████████░░░░░░░░░░░░░░░░   35.45 % 
-Vue                      2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.02 % 
-TypeScript               56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 % 
-Markdown                 46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+Go                       7 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   38.19 % 
+Other                    5 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   27.48 % 
+Vue                      2 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
+SQL                      1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Markdown                 1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 29 mins      ███████████████████░░░░░░   75.29 % 
-Antigravity CLI          3 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.87 % 
-DataGrip                 1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
-Antigravity              23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+VS Code                  13 hrs 58 mins      ███████████████████░░░░░░   75.66 % 
+Antigravity CLI          2 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.64 % 
+DataGrip                 1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.57 % 
+Antigravity              23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.13 % 
 
 🐱‍💻 Projects: 
-shipping-be              8 hrs 15 mins       ██████████░░░░░░░░░░░░░░░   40.08 % 
-shipping                 4 hrs 53 mins       ██████░░░░░░░░░░░░░░░░░░░   23.79 % 
-rayhan.ahmad@temasline.co2 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.68 % 
-shipping-admin-fe        2 hrs 4 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.11 % 
-shipping-customer-fe     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+shipping-be              7 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   38.97 % 
+shipping                 3 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+shipping-admin-fe        2 hrs 3 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+rayhan.ahmad@temasline.co1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.75 % 
+shipping-customer-fe     1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
 
 💻 Operating System: 
-Linux                    20 hrs 35 mins      █████████████████████████   100.00 % 
+Linux                    18 hrs 27 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 13 hrs 27 mins (65.39%)
+⏱ AI Coding Time: 9 hrs 36 mins (52.03%)
 
-✍️ 0 lines written by AI, 508 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 621 lines written by hand (0.0% AI-written)
 
-🔤 592,751 Input Tokens, 45,213 Output Tokens
+🔤 1,012,394 Input Tokens, 25,710 Output Tokens
 
-💵 $1.23 Estimated AI Cost This Week
+💵 $1.81 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 246 AI Prompts
+🧠 18 AI Sessions, 172 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 240 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📝 Concise Prompter — average 292 characters per prompt
+🔁 Iterative Prompter — average 10 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/12/2026 23:58:29 UTC
+ Last Updated on 11/12/2026 02:27:21 UTC
 <!--END_SECTION:waka-->
