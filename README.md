@@ -1,5 +1,5 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C894%20hrs%2054%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C897%20hrs%2029%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-320%20hrs%203%20mins-blue?style=flat)
 
@@ -30,35 +30,35 @@ Sunday                   277 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       5 hrs 2 mins        ███████████░░░░░░░░░░░░░░   43.41 % 
-Vue                      2 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   18.82 % 
-SQL                      1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-TypeScript               1 hr 38 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
-Bash                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
+Go                       4 hrs 32 mins       ████████████░░░░░░░░░░░░░   47.60 % 
+Vue                      1 hr 56 mins        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+SQL                      1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+TypeScript               57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+Bash                     40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.04 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 3 mins        ███████████████████░░░░░░   77.99 % 
-DataGrip                 1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Antigravity              49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
-Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+VS Code                  7 hrs 30 mins       ████████████████████░░░░░   78.63 % 
+DataGrip                 1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+Antigravity              49 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 % 
+Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🐱‍💻 Projects: 
-shipping-be              5 hrs               ███████████░░░░░░░░░░░░░░   43.21 % 
-shipping-customer-fe     4 hrs 19 mins       █████████░░░░░░░░░░░░░░░░   37.30 % 
-temas                    1 hr 42 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-atlantic                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
-shipping-admin-fe        8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+shipping-be              4 hrs 35 mins       ████████████░░░░░░░░░░░░░   48.05 % 
+shipping-customer-fe     3 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   37.50 % 
+temas                    1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+rayhan.ahmad@temasline.co5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+shipping                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
 
 💻 Operating System: 
-Linux                    11 hrs 36 mins      █████████████████████████   100.00 % 
+Linux                    9 hrs 32 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 mins (7.5%)
+⏱ AI Coding Time: 52 mins (9.12%)
 
-✍️ 0 lines written by AI, 814 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 736 lines written by hand (0.0% AI-written)
 
 🔤 139,756 Input Tokens, 23,995 Output Tokens
 
@@ -76,5 +76,5 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 24/12/2026 16:15:15 UTC
+ Last Updated on 25/12/2026 16:23:40 UTC
 <!--END_SECTION:waka-->
