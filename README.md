@@ -1,5 +1,5 @@
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C897%20hrs%2029%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C900%20hrs%2047%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-320%20hrs%203%20mins-blue?style=flat)
 
@@ -30,51 +30,32 @@ Sunday                   277 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Go                       4 hrs 4 mins        █████████████░░░░░░░░░░░░   50.25 % 
-Vue                      1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
-TypeScript               48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.01 % 
-SQL                      46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
-Bash                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Go                       6 hrs 47 mins       ███████████████████░░░░░░   74.56 % 
+SQL                      44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+Vue                      34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
+TypeScript               29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+Bash                     24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 29 mins       ████████████████████░░░░░   79.95 % 
-Antigravity              49 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.12 % 
-DataGrip                 46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
-Antigravity CLI          1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+VS Code                  8 hrs 22 mins       ███████████████████████░░   91.83 % 
+DataGrip                 44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
 
 🐱‍💻 Projects: 
-shipping-be              4 hrs 5 mins        █████████████░░░░░░░░░░░░   50.38 % 
-shipping-customer-fe     3 hrs 3 mins        █████████░░░░░░░░░░░░░░░░   37.72 % 
-temas                    46 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
-rayhan.ahmad@temasline.co5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
-shipping                 4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.91 % 
+shipping-be              6 hrs 51 mins       ███████████████████░░░░░░   75.13 % 
+shipping-customer-fe     1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.24 % 
+temas                    44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
+shipping                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
 
 💻 Operating System: 
-Linux                    8 hrs 6 mins        █████████████████████████   100.00 % 
+Linux                    9 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 52 mins (10.73%)
-
-✍️ 0 lines written by AI, 478 lines written by hand (0.0% AI-written)
-
-🔤 139,756 Input Tokens, 23,995 Output Tokens
-
-💵 $0.78 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 3 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 143 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 28/12/2026 19:55:11 UTC
+ Last Updated on 29/12/2026 17:02:08 UTC
 <!--END_SECTION:waka-->
